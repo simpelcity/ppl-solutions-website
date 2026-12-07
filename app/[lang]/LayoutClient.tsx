@@ -42,7 +42,7 @@ export default function LayoutClient({ children, dict, lang, forceHideFooter = f
     <>
       <Navbar dict={dict} lang={lang} />
       {dbPaused && (
-        <Alert variant="warning" onClose={() => setShow(false)} className="rounded-0 mb-0 text-center position-fixed z-1" dismissible>
+        <Alert variant="warning" onClose={() => setShow(false)} className="rounded-0 mb-0 text-center position-fixed z-1 w-100" dismissible>
           <strong>{dict.databasePaused.title}</strong> {dict.databasePaused.body}{" "}
           <Alert.Link href={`${currentLang}/contact`}>{dict.databasePaused.contact}</Alert.Link>
         </Alert>
